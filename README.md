@@ -94,7 +94,7 @@ The project implements a **Convolutional Neural Network (CNN)** for multi-class 
    - Confidence score for each prediction
    - Visual comparison of predicted vs actual labels
 
-## 📁 Project Structure
+## 📁 Project Structure should be like this:
 
 ```
 Deba Leaf/
